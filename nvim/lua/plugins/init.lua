@@ -1,0 +1,5 @@
+require("plugins.colors")
+require("plugins.files")
+require("plugins.search")
+require("plugins.cmp")
+require("plugins.lsp")

@@ -1,0 +1,17 @@
+// Project tasks configuration. See gram://docs/tasks for documentation.
+//
+// Example:
+[
+  {
+    "label": "build.sh",
+    "command": "bash build.sh",
+    "use_new_terminal": false,
+    "allow_concurrent_runs": false,
+    "reveal": "no_focus",
+    "reveal_target": "dock",
+    "hide": "on_success",
+    "show_summary": true,
+    "show_command": true,
+    "save": "none",
+  },
+]
