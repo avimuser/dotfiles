@@ -4,40 +4,24 @@ size=17
 [window]
 dynamic_padding = true
 
-# Colors (Everforest Dark Hard)
-
 [colors.primary]
-background = '#272e33'
-foreground = '#d3c6aa'
-
+foreground = "#ECE1D7"
+background = "#292522"
 [colors.normal]
-black   = '#414b50'
-red     = '#e67e80'
-green   = '#a7c080'
-yellow  = '#dbbc7f'
-blue    = '#7fbbb3'
-magenta = '#d699b6'
-cyan    = '#83c092'
-white   = '#d3c6aa'
-
+black      = "#34302C"
+red        = "#BD8183"
+green      = "#78997A"
+yellow     = "#E49B5D"
+blue       = "#7F91B2"
+magenta    = "#B380B0"
+cyan       = "#7B9695"
+white      = "#C1A78E"
 [colors.bright]
-black   = '#414b50'
-red     = '#e67e80'
-green   = '#a7c080'
-yellow  = '#dbbc7f'
-blue    = '#7fbbb3'
-magenta = '#d699b6'
-cyan    = '#83c092'
-white   = '#d3c6aa'
-
-[colors.selection]
-background = '#4c3743'
-text       = '#d3c6aa'
-
-[colors.search.matches]
-background = '#a7c080'
-foreground = '#272e33'
-
-[colors.search.focused_match]
-background = '#e67e80'
-foreground = '#272e33'
+black      = "#867462"
+red        = "#D47766"
+green      = "#85B695"
+yellow     = "#EBC06D"
+blue       = "#A3A9CE"
+magenta    = "#CF9BC2"
+cyan       = "#89B3B6"
+white      = "#ECE1D7"

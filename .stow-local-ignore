@@ -2,3 +2,6 @@ install.sh
 local.conf
 todo.md
 niri-portals.conf
+.stowrc
+README.md
+.git

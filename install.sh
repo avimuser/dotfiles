@@ -2,7 +2,7 @@
 
 set -euo pipefail
 
-cachyos-rate-mirrors
+sudo cachyos-rate-mirrors
 
 packages=(
     adwaita-fonts
@@ -32,6 +32,9 @@ packages=(
     bluez
     bluetui
 
+    gram
+    base-devel
+    stow
     git-credential-manager
     fish
     paru
@@ -52,5 +55,8 @@ sudo cp niri-portals.conf /usr/share/xdg-desktop-portal/niri-portals.conf
 sudo pacman -Rdd nautilus --noconfirm
 pacman -Qqtd | sudo pacman -Rns - --noconfirm
 
-dconf write /org/gnome/desktop/interface/color-scheme '"prefer-dark"'
-curl -O ~/Pictures/wallpaper.png https://w.wallhaven.cc/full/3q/wallhaven-3qg7kv.jpg
+gsettings set org.gnome.desktop.interface color-scheme 'prefer-dark'
+mkdir -p ~/Pictures/
+curl https://www.nasa.gov/wp-content/uploads/2026/10/55604475252-31d25bf2e0-o.jpg -o ~/Pictures/wallpaper.png
+mkdir -p ~/.config
+stow . -t ~/.config

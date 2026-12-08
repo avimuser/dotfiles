@@ -46,8 +46,7 @@
   "ui_font_size": 16.0,
   "buffer_font_size": 20.0,
   "theme": {
-    "mode": "system",
-    "light": "Ayu Light",
-    "dark": "Ayu Dark",
+    "light": "Melange Light",
+    "dark": "Melange Dark",
   },
 }

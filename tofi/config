@@ -10,7 +10,7 @@ num-results = 5
 text-cursor = true
 
 font-size = 28
-background-color = 1a1a1acc
-selection-color = a7c080
-input-color = d3c6aa
-text-color = 3c4841
+background-color = 292522cc
+selection-color = 85B695
+input-color = ECE1D7
+text-color = 867f78
